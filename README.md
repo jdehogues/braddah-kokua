@@ -1,0 +1,7 @@
+# Braddah Kokua
+
+**Da People’s Report**
+
+Braddah Kokua is a skills-only ChatGPT plugin by independent developer Jonathan Dehogues. It drafts Daily Progress Reports from field notes, including labor, work status, materials, blockers, safety, and follow-up questions.
+
+Version 2.0.0 is a release candidate. Public directory availability and standalone Free ChatGPT access are pending verification.
