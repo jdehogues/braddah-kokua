@@ -1,0 +1,10 @@
+*.zip
+.env
+.env.*
+.DS_Store
+Thumbs.db
+private/
+docs/privacy.html
+docs/terms.html
+plugin/*
+!plugin/README.md
