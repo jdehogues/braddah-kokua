@@ -1,0 +1,23 @@
+name: Bug report
+description: Report an unexpected result using fictional notes
+body:
+  - type: markdown
+    attributes:
+      value: GitHub Issues are public. Keep confidential project details, employee information, credentials, and sensitive documents out of your report.
+  - type: input
+    id: environment
+    attributes:
+      label: Plugin version and ChatGPT surface
+      placeholder: "Example: 2.0.0, ChatGPT web"
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and fictional prompt
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Actual and expected result
+    validations:
+      required: true
